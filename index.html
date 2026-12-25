@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanaka B1stro | Niš – Spoj tradicije i savremenih ukusa</title>
+  <meta name="description" content="Tanaka B1stro, 9. Brigade 25g, Niš. Sushi, ramen, burgeri i azijsko-bistro kuhinja. Demo prikaz početne stranice.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" aria-label="Tanaka B1stro Početna">
+        <span class="brand-mark">田中</span>
+        <span class="brand-title">Tanaka B1stro</span>
+        <span class="demo-pill">DEMO</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html" class="is-active" data-i18n="nav_home">Početna</a></li>
+          <li><a href="meni.html" class="demo-link" data-i18n="nav_menu">Meni</a></li>
+          <li><a href="rituali.html" class="demo-link" data-i18n="nav_rituals">Rituali</a></li>
+          <li><a href="o-nama.html" class="demo-link" data-i18n="nav_about">O nama</a></li>
+          <li><a href="kontakt.html" class="demo-link" data-i18n="nav_contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-slider" id="langSlider" role="group" aria-label="Izbor jezika" data-lang="sr">
+          <span class="lang-slider-pill" id="langSliderPill" aria-hidden="true"></span>
+          <button type="button" class="lang-option is-active" data-lang-choice="sr" aria-pressed="true">SR</button>
+          <button type="button" class="lang-option" data-lang-choice="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="burger" id="navToggle" aria-label="Otvori navigaciju" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Uvodna sekcija">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-kicker" data-i18n="hero_address">9. Brigade 25g · Niš</div>
+          <h1>Tanaka<br><em>B1stro</em></h1>
+          <p class="hero-lead" data-i18n="hero_slogan">Spoj tradicije i savremenih ukusa.</p>
+          <div class="hero-cta-row">
+            <a href="meni.html" class="btn btn-ink demo-link" data-i18n="cta_menu">Pogledaj meni</a>
+            <a href="kontakt.html" class="btn btn-line demo-link" data-i18n="cta_reserve">Rezerviši sto</a>
+          </div>
+          <div class="hero-meta">
+            <span data-i18n="hero_hours">Pon – Ned: 12:00 – 23:00</span>
+            <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer">@tanakab1stro</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-video-box">
+            <video id="heroVideo" autoplay muted loop playsinline
+                   poster="slike/sushi.webp"
+                   aria-hidden="true">
+              <source src="https://videos.pexels.com/video-files/3298572/3298572-hd_1920_1080_25fps.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="hero-caption">
+            <span>01</span>
+            <p data-i18n="hero_caption">Svežina pulta, toplina večeri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-row">
+          <div>
+            <p class="eyebrow" data-i18n="menu_tag">Izdvojeno iz menija</p>
+            <h2 id="menu-heading" data-i18n="menu_title">Potpis kuće</h2>
+          </div>
+          <a href="meni.html" class="link-arrow demo-link" data-i18n="menu_cta">Ceo meni &rarr;</a>
+        </div>
+
+        <div class="magazine-menu">
+          <article class="mag-item">
+            <div class="mag-thumb">
+              <img src="slike/sushi2.webp"
+                   alt="Sushi rolnice sa lososom, tunom i mangom"
+                   loading="lazy">
+            </div>
+            <div class="mag-info">
+              <span class="mag-index" data-i18n="dish_1_code">01 / Sushi</span>
+              <h3 data-i18n="dish_1_title">Losos, Tuna &amp; Mango</h3>
+              <p data-i18n="dish_1_desc">Sveže sečeni fileti, zreli mango i kremasti završetak.</p>
+            </div>
+          </article>
+
+          <article class="mag-item">
+            <div class="mag-thumb">
+              <img src="slike/ramen.webp"
+                   alt="Ramen činija sa rezancima, jajetom i začinskim biljem"
+                   loading="lazy">
+            </div>
+            <div class="mag-info">
+              <span class="mag-index" data-i18n="dish_2_code">02 / Ramen</span>
+              <h3 data-i18n="dish_2_title">Sporo Kuvani Ramen</h3>
+              <p data-i18n="dish_2_desc">Dubok bujon, elastični rezanci i marinirano jaje.</p>
+            </div>
+          </article>
+
+          <article class="mag-item">
+            <div class="mag-thumb">
+              <img src="slike/bistro burger.webp"
+                   alt="Burger sa topljenim sirom i brioche zemičkom"
+                   loading="lazy">
+            </div>
+            <div class="mag-info">
+              <span class="mag-index" data-i18n="dish_3_code">03 / Bistro</span>
+              <h3 data-i18n="dish_3_title">Bistro Burger</h3>
+              <p data-i18n="dish_3_desc">Sočna junetina, karamelizovani luk i blaga glazura.</p>
+            </div>
+          </article>
+
+          <article class="mag-item">
+            <div class="mag-thumb">
+              <img src="slike/vege rolnice.webp"
+                   alt="Vegetarijanske sushi rolnice sa avokadom i povrćem"
+                   loading="lazy">
+            </div>
+            <div class="mag-info">
+              <span class="mag-index" data-i18n="dish_4_code">04 / Biljno</span>
+              <h3 data-i18n="dish_4_title">Vege Rolnice</h3>
+              <p data-i18n="dish_4_desc">Avokado, krastavac i susam za lagan i čist izbor.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rituals-section" aria-labelledby="rituals-heading">
+      <div class="container">
+        <div class="section-row">
+          <div>
+            <p class="eyebrow eyebrow-light" data-i18n="rituals_tag">Kulinarski rituali</p>
+            <h2 id="rituals-heading" data-i18n="rituals_title">Uparivanja i večernji tempo</h2>
+          </div>
+          <a href="rituali.html" class="link-arrow link-light demo-link" data-i18n="rituals_cta">Svi rituali &rarr;</a>
+        </div>
+
+        <div class="ritual-rows">
+          <article class="ritual-row">
+            <div class="ritual-num">01</div>
+            <div class="ritual-text">
+              <h3 data-i18n="ritual_1_title">Zlatni sat</h3>
+              <p data-i18n="ritual_1_desc">Hlađeni čajevi i prvi zalogaji lososa pre glavnog obroka.</p>
+            </div>
+            <div class="ritual-img">
+              <img src="slike/ambient 1.webp"
+                   alt="Večernji ambijent bistroa uz prigušena svetla"
+                   loading="lazy">
+            </div>
+          </article>
+
+          <article class="ritual-row">
+            <div class="ritual-num">02</div>
+            <div class="ritual-text">
+              <h3 data-i18n="ritual_2_title">Umami kontrast</h3>
+              <p data-i18n="ritual_2_desc">Dimljena soja, čili ulje i hrskavi susam za buđenje nepca.</p>
+            </div>
+            <div class="ritual-img">
+              <img src="slike/azijski ramen.webp"
+                   alt="Azijski specijaliteti sa štapićima"
+                   loading="lazy">
+            </div>
+          </article>
+
+          <article class="ritual-row">
+            <div class="ritual-num">03</div>
+            <div class="ritual-text">
+              <h3 data-i18n="ritual_3_title">Deljenje za stolom</h3>
+              <p data-i18n="ritual_3_desc">Tanje plate, topli bujoni i opušteni razgovori do kasnih sati.</p>
+            </div>
+            <div class="ritual-img">
+              <img src="slike/ambient 2.webp"
+                   alt="Postavka stolova u restoranu spremna za goste"
+                   loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reels-section" aria-labelledby="reels-heading">
+      <div class="container">
+        <div class="section-row">
+          <div>
+            <p class="eyebrow">Instagram Reels</p>
+            <h2 id="reels-heading" data-i18n="reels_title">@tanakab1stro u pokretu</h2>
+          </div>
+          <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer" class="btn btn-ink" data-i18n="reels_cta">Instagram profil</a>
+        </div>
+
+        <div class="reels-asymmetric">
+          <article class="reel-card reel-feature">
+            <img src="slike/sushi.webp"
+                 alt="Sushi priprema – video pregled"
+                 loading="lazy">
+            <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer" class="reel-trigger" aria-label="Otvori Reel o sushiju na Instagramu">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <polygon points="8 5 19 12 8 19 8 5"></polygon>
+              </svg>
+            </a>
+            <div class="reel-overlay">
+              <span>@tanakab1stro</span>
+              <p data-i18n="reel_1_desc">Rolanje na licu mesta i završni rez pre posluženja.</p>
+            </div>
+          </article>
+
+          <div class="reel-stack">
+            <article class="reel-card">
+              <img src="slike/ramen 2.webp"
+                   alt="Serviranje ramena – video pregled"
+                   loading="lazy">
+              <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer" class="reel-trigger" aria-label="Otvori Reel o ramenu na Instagramu">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                </svg>
+              </a>
+              <div class="reel-overlay">
+                <span>@tanakab1stro</span>
+                <p data-i18n="reel_2_desc">Para iz činije i slojevi začina koji otvaraju večeru.</p>
+              </div>
+            </article>
+
+            <article class="reel-card">
+              <img src="slike/burger 2.webp"
+                   alt="Bistro burger – video pregled"
+                   loading="lazy">
+              <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer" class="reel-trigger" aria-label="Otvori Reel o burgeru na Instagramu">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                </svg>
+              </a>
+              <div class="reel-overlay">
+                <span>@tanakab1stro</span>
+                <p data-i18n="reel_3_desc">Brzi pogled na bistro klasike iz naše kuhinje.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" aria-labelledby="about-heading">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <p class="eyebrow" data-i18n="about_tag">O nama</p>
+          <h2 id="about-heading" data-i18n="about_title">Preciznost japanskog pulta, toplina niškog bistroa</h2>
+          <p data-i18n="about_desc">U Tanaka B1strou svako veče spajamo pažljivo balansirane rolnice, bogate bujone i kraft burgere u opuštenom ambijentu.</p>
+          <a href="o-nama.html" class="link-arrow demo-link" data-i18n="about_link">Više o priči &rarr;</a>
+        </div>
+        <div class="about-image">
+          <img src="slike/ambient 3.webp"
+               alt="Enterijer restorana sa toplim osvetljenjem i drvenim stolovima"
+               loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-band">
+        <div class="contact-img">
+          <img src="slike/burger 3.webp"
+               alt="Detalj burgera sa susamom i prilogom"
+               loading="lazy">
+        </div>
+        <div class="contact-col">
+          <p class="eyebrow" data-i18n="contact_tag">Kontakt</p>
+          <h2 id="contact-heading">9. Brigade 25g, Niš</h2>
+          <p data-i18n="contact_hours">Pon – Ned: 12:00 – 23:00</p>
+          <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer" class="contact-ig">@tanakab1stro</a>
+        </div>
+        <div class="contact-action">
+          <a href="kontakt.html" class="btn btn-accent demo-link" data-i18n="contact_cta">Detalji i lokacija</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark">田中</span>
+        <span>Tanaka B1stro</span>
+      </div>
+      <p class="footer-demo" data-i18n="footer_demo">Demo prikaz – prikazana je samo početna stranica.</p>
+      <div class="footer-right">
+        <a href="https://www.instagram.com/tanakab1stro/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span>&copy; 2026 Tanaka B1stro</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="demoToast" role="status" aria-live="polite" aria-hidden="true" data-i18n="toast_msg">
+    Demo prikaz – stranica je u izradi
+  </div>
+</body>
+</html>
